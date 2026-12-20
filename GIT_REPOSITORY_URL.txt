@@ -1,0 +1,3 @@
+Git repository (AI4129 Project 2 - FairVoice):
+https://github.com/etornamowen/FairVoice-AI4129-speech-processing
+Branch: main

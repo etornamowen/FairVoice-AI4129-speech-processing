@@ -2,7 +2,7 @@
 
 **AI4129 – Speech Processing · Project 2 · Academic City University**
 Student: **Owen Etornam Dzeni-Tutu** · Lecturer: Jeremiah Ishaya · December 2026
-
+Repository: https://github.com/etornamowen/FairVoice-AI4129-speech-processing
 
 ## 1. Project overview
 FairVoice is a complete, reproducible speech emotion recognition (SER) study. A **1-D CNN** recognises six acted emotions

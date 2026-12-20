@@ -32,7 +32,8 @@ def main() -> None:
     S = load_summary()
     info_path = ROOT / "reports" / "report_build_info.json"
     info = json.loads(info_path.read_text()) if info_path.exists() else {}
-    url = (ROOT / "GIT_REPOSITORY_URL.txt").read_text().strip() if (ROOT / "GIT_REPOSITORY_URL.txt").exists() else ""
+    url_txt = (ROOT / "GIT_REPOSITORY_URL.txt").read_text() if (ROOT / "GIT_REPOSITORY_URL.txt").exists() else ""
+    url = next((w for w in url_txt.split() if w.startswith(("http", "git@"))), "")
     text = f"""# FairVoice: Bias and Explainability in Speech Emotion Recognition
 
 **AI4129 – Speech Processing · Project 2 · Academic City University**
