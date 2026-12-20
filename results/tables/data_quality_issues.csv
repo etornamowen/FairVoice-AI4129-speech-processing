@@ -1,0 +1,2 @@
+file_id,speaker_id,emotion,duration_s,peak,issue
+1076_MTI_SAD_XX,1076,SAD,2.56925,0.0,silent (peak < 0.001)

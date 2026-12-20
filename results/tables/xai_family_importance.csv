@@ -1,0 +1,9 @@
+family,n_channels,share_total_%,mean_abs_shap_per_channel,model
+MFCC,40,46.054653,0.0015869855,baseline
+Delta-MFCC,40,47.957752,0.0016525639,baseline
+Pitch,2,2.5646603,0.0017674994,baseline
+Energy,2,3.422933,0.0023589996,baseline
+MFCC,40,43.77867,0.00096832233,reweighted
+Delta-MFCC,40,48.072216,0.0010632895,reweighted
+Pitch,2,3.302812,0.0014610708,reweighted
+Energy,2,4.846302,0.002143867,reweighted

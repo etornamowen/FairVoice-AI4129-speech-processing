@@ -1,0 +1,4 @@
+scheme,n_clips,max_weight,effective_sample_size,ess_%_of_clips
+baseline (no weights),5147,1.0,5147.0,100.0
+reweighted (power 1),5147,10.047174453735352,1810.131591796875,35.16867285402905
+tempered (power 0.5),5147,3.7863693237304688,4221.49609375,82.01857574800854

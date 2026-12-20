@@ -1,0 +1,4 @@
+race,n_clips,n_speakers,error_rate
+African American,410,5,0.4512195121951219
+Asian,164,2,0.5060975609756098
+Caucasian,982,12,0.439918533604888

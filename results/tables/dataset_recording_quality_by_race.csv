@@ -1,0 +1,5 @@
+race,n_clips,pct_no_voiced_pitch,median_energy_range_db,mean_voiced_fraction
+African American,1804,7.151,22.164,0.398
+Asian,568,5.986,20.369,0.358
+Caucasian,4987,8.683,20.77,0.378
+Unknown,82,7.317,19.659,0.405

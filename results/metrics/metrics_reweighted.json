@@ -1,0 +1,140 @@
+{
+  "holdout_overall": [
+    {
+      "model": "reweighted",
+      "n": 1556,
+      "accuracy": 0.5475578406,
+      "macro_precision": 0.5509601975,
+      "macro_recall": 0.547383774,
+      "macro_f1": 0.5439168597
+    }
+  ],
+  "cv_overall": [
+    {
+      "model": "reweighted",
+      "n": 7441,
+      "accuracy": 0.5047708641,
+      "macro_precision": 0.5041623759,
+      "macro_recall": 0.505370642,
+      "macro_f1": 0.5003875555
+    }
+  ],
+  "holdout_fairness": [
+    {
+      "model": "reweighted",
+      "attribute": "sex",
+      "n_groups": 2,
+      "best_group": "Female",
+      "best_group_f1": 0.5432391091,
+      "worst_group": "Male",
+      "worst_group_f1": 0.5378769899,
+      "worst_group_n_speakers": 10,
+      "macro_f1_gap": 0.0053621192,
+      "f1_ratio_min_over_max": 0.9901293572,
+      "accuracy_gap": 0.0077412513,
+      "worst_group_accuracy": 0.5434782609,
+      "mean_tpr_gap": 0.14444395,
+      "max_tpr_gap": 0.2420634921,
+      "max_tpr_gap_emotion": "FEA",
+      "mean_fpr_gap": 0.0177143966,
+      "max_fpr_gap": 0.0454676953
+    },
+    {
+      "model": "reweighted",
+      "attribute": "race",
+      "n_groups": 3,
+      "best_group": "Caucasian",
+      "best_group_f1": 0.5470192513,
+      "worst_group": "African American",
+      "worst_group_f1": 0.5292302738,
+      "worst_group_n_speakers": 5,
+      "macro_f1_gap": 0.0177889775,
+      "f1_ratio_min_over_max": 0.9674801619,
+      "accuracy_gap": 0.0158536585,
+      "worst_group_accuracy": 0.5390243902,
+      "mean_tpr_gap": 0.2093378843,
+      "max_tpr_gap": 0.4285714286,
+      "max_tpr_gap_emotion": "SAD",
+      "mean_fpr_gap": 0.0590549808,
+      "max_fpr_gap": 0.1102941176
+    },
+    {
+      "model": "reweighted",
+      "attribute": "ethnicity",
+      "n_groups": 2,
+      "best_group": "Hispanic",
+      "best_group_f1": 0.5911425588,
+      "worst_group": "Not Hispanic",
+      "worst_group_f1": 0.5339691965,
+      "worst_group_n_speakers": 16,
+      "macro_f1_gap": 0.0571733623,
+      "f1_ratio_min_over_max": 0.9032832919,
+      "accuracy_gap": 0.0545646372,
+      "worst_group_accuracy": 0.5389312977,
+      "mean_tpr_gap": 0.0887685337,
+      "max_tpr_gap": 0.2738095238,
+      "max_tpr_gap_emotion": "FEA",
+      "mean_fpr_gap": 0.0294563572,
+      "max_fpr_gap": 0.0559527678
+    }
+  ],
+  "cv_fairness": [
+    {
+      "model": "reweighted",
+      "attribute": "sex",
+      "n_groups": 2,
+      "best_group": "Female",
+      "best_group_f1": 0.5089552741,
+      "worst_group": "Male",
+      "worst_group_f1": 0.4919177284,
+      "worst_group_n_speakers": 48,
+      "macro_f1_gap": 0.0170375457,
+      "f1_ratio_min_over_max": 0.9665244736,
+      "accuracy_gap": 0.0111896236,
+      "worst_group_accuracy": 0.4994910941,
+      "mean_tpr_gap": 0.0400356144,
+      "max_tpr_gap": 0.1338425236,
+      "max_tpr_gap_emotion": "FEA",
+      "mean_fpr_gap": 0.0146526425,
+      "max_fpr_gap": 0.0362392034
+    },
+    {
+      "model": "reweighted",
+      "attribute": "race",
+      "n_groups": 3,
+      "best_group": "Asian",
+      "best_group_f1": 0.5288327386,
+      "worst_group": "African American",
+      "worst_group_f1": 0.4882798999,
+      "worst_group_n_speakers": 22,
+      "macro_f1_gap": 0.0405528387,
+      "f1_ratio_min_over_max": 0.9233163233,
+      "accuracy_gap": 0.0447323631,
+      "worst_group_accuracy": 0.4922394678,
+      "mean_tpr_gap": 0.0843867988,
+      "max_tpr_gap": 0.2510376222,
+      "max_tpr_gap_emotion": "SAD",
+      "mean_fpr_gap": 0.0384816389,
+      "max_fpr_gap": 0.0742801753
+    },
+    {
+      "model": "reweighted",
+      "attribute": "ethnicity",
+      "n_groups": 2,
+      "best_group": "Hispanic",
+      "best_group_f1": 0.500965373,
+      "worst_group": "Not Hispanic",
+      "worst_group_f1": 0.5002647065,
+      "worst_group_n_speakers": 81,
+      "macro_f1_gap": 0.0007006665,
+      "f1_ratio_min_over_max": 0.9986013674,
+      "accuracy_gap": 0.0026206343,
+      "worst_group_accuracy": 0.5024390244,
+      "mean_tpr_gap": 0.0285618387,
+      "max_tpr_gap": 0.0646899078,
+      "max_tpr_gap_emotion": "FEA",
+      "mean_fpr_gap": 0.0122523079,
+      "max_fpr_gap": 0.0185444123
+    }
+  ]
+}

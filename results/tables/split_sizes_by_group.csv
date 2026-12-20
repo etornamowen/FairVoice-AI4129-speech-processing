@@ -1,0 +1,19 @@
+split,sex,race,n_speakers,n_clips
+test,Female,African American,2,164
+test,Female,Asian,1,82
+test,Female,Caucasian,6,490
+test,Male,African American,3,246
+test,Male,Asian,1,82
+test,Male,Caucasian,6,492
+train,Female,African American,6,492
+train,Female,Asian,1,82
+train,Female,Caucasian,22,1791
+train,Female,Unknown,1,82
+train,Male,African American,9,738
+train,Male,Asian,3,240
+train,Male,Caucasian,21,1722
+val,Female,African American,1,82
+val,Female,Caucasian,3,246
+val,Male,African American,1,82
+val,Male,Asian,1,82
+val,Male,Caucasian,3,246

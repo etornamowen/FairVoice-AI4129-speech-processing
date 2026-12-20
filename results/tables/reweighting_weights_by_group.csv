@@ -1,0 +1,8 @@
+sex_race,n_clips,n_speakers,mean_weight,share_of_loss_before_%,share_of_loss_after_%
+Female / African American,492,6,1.724,9.559,16.479
+Female / Asian,82,1,10.047,1.593,16.007
+Female / Caucasian,1791,22,0.474,34.797,16.479
+Female / Unknown,82,1,1.005,1.593,1.601
+Male / African American,738,9,1.149,14.338,16.479
+Male / Asian,240,3,3.534,4.663,16.479
+Male / Caucasian,1722,21,0.493,33.456,16.479

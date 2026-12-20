@@ -1,0 +1,3 @@
+ethnicity,n_clips,n_speakers,error_rate
+Hispanic,246,3,0.44308943089430897
+Not Hispanic,1310,16,0.45114503816793894

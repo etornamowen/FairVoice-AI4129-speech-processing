@@ -1,0 +1,9 @@
+family,n_channels,share_total_%,mean_abs_shap_per_channel,sex
+MFCC,40,43.66032,0.0009767447,Female
+Delta-MFCC,40,48.200294,0.0010783104,Female
+Pitch,2,3.5516207,0.001589098,Female
+Energy,2,4.5877542,0.002052694,Female
+MFCC,40,43.885906,0.0009608534,Male
+Delta-MFCC,40,47.956154,0.0010499688,Male
+Pitch,2,3.0773628,0.0013475372,Male
+Energy,2,5.0805764,0.0022247185,Male

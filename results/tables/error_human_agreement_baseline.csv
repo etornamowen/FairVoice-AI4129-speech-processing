@@ -1,0 +1,3 @@
+human_label_matches_intended,n_clips,model_accuracy
+False,769,0.4616384915474642
+True,787,0.636594663278272

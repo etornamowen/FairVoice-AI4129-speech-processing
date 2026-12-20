@@ -1,0 +1,3 @@
+ethnicity,n_clips,pct_no_voiced_pitch,median_energy_range_db,mean_voiced_fraction
+Hispanic,820,3.415,20.828,0.435
+Not Hispanic,6621,8.669,21.047,0.375

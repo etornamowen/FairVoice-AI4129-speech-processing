@@ -1,0 +1,92 @@
+speaker_id,sex,race,split,fold
+1001,Male,Caucasian,train,3
+1002,Female,Caucasian,train,3
+1003,Female,Caucasian,train,2
+1004,Female,Caucasian,train,3
+1005,Male,African American,test,4
+1006,Female,Caucasian,test,2
+1007,Female,African American,test,1
+1008,Female,Caucasian,train,4
+1009,Female,Caucasian,train,1
+1010,Female,Caucasian,train,0
+1011,Male,Caucasian,test,0
+1012,Female,Caucasian,train,2
+1013,Female,Caucasian,train,4
+1014,Male,Caucasian,train,4
+1015,Male,African American,train,3
+1016,Male,Caucasian,val,0
+1017,Male,Caucasian,train,2
+1018,Female,Caucasian,test,0
+1019,Male,Asian,train,2
+1020,Female,Caucasian,train,3
+1021,Female,Caucasian,train,0
+1022,Male,Caucasian,train,3
+1023,Male,Caucasian,train,0
+1024,Female,Caucasian,val,4
+1025,Female,Caucasian,train,3
+1026,Male,Caucasian,train,4
+1027,Male,Caucasian,train,4
+1028,Female,Caucasian,train,3
+1029,Female,African American,test,0
+1030,Female,African American,train,0
+1031,Male,Caucasian,train,3
+1032,Male,African American,train,0
+1033,Male,Caucasian,train,0
+1034,Male,Caucasian,train,2
+1035,Male,Caucasian,train,4
+1036,Male,African American,train,3
+1037,Female,Caucasian,train,0
+1038,Male,African American,train,4
+1039,Male,African American,train,3
+1040,Male,Caucasian,train,2
+1041,Male,Caucasian,test,1
+1042,Male,African American,train,4
+1043,Female,Caucasian,train,3
+1044,Male,Caucasian,test,1
+1045,Male,Asian,train,4
+1046,Female,Caucasian,train,1
+1047,Female,Unknown,train,2
+1048,Male,Caucasian,test,1
+1049,Female,Caucasian,train,1
+1050,Male,African American,val,2
+1051,Male,Caucasian,train,3
+1052,Female,Caucasian,val,2
+1053,Female,Caucasian,val,1
+1054,Female,Caucasian,train,2
+1055,Female,Caucasian,train,1
+1056,Female,African American,train,1
+1057,Male,Caucasian,train,3
+1058,Female,Caucasian,train,1
+1059,Male,African American,train,1
+1060,Female,African American,train,2
+1061,Female,African American,train,4
+1062,Male,Caucasian,train,2
+1063,Female,African American,val,3
+1064,Male,Caucasian,train,0
+1065,Male,Caucasian,train,2
+1066,Male,Caucasian,test,1
+1067,Male,Caucasian,val,1
+1068,Male,Caucasian,train,4
+1069,Male,Caucasian,train,2
+1070,Male,African American,test,0
+1071,Male,Caucasian,train,0
+1072,Female,Asian,train,4
+1073,Female,African American,train,2
+1074,Female,African American,train,3
+1075,Female,Caucasian,train,0
+1076,Female,Caucasian,test,2
+1077,Male,Caucasian,val,1
+1078,Female,Caucasian,test,0
+1079,Female,Caucasian,test,4
+1080,Male,African American,test,1
+1081,Male,Asian,test,1
+1082,Female,Caucasian,train,1
+1083,Male,African American,train,2
+1084,Female,Caucasian,test,4
+1085,Male,Asian,train,0
+1086,Male,Caucasian,test,4
+1087,Male,Caucasian,train,3
+1088,Male,African American,train,0
+1089,Female,Caucasian,train,4
+1090,Male,Asian,val,3
+1091,Female,Asian,test,0
