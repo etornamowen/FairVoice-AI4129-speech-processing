@@ -570,8 +570,8 @@ def build_blocks() -> list:
               "contains 2 Asian actors, and the bootstrap cannot capture the uncertainty of single-actor cells. pYIN fails on about "
               "8% of clips, unevenly by gender. SHAP explanations are approximate: expected-gradient attributions add up to the "
               "model output only approximately. They describe the model's sensitivity, not causal or perceptual importance, and "
-              "they show *where* evidence lies but not *why* an acoustic pattern means an emotion. MPS training is seeded but not "
-              "bit-for-bit deterministic. Finally, only two mitigation strategies (plus one diagnostic) were tested."))
+              "they show *where* evidence lies but not *why* an acoustic pattern means an emotion. A full re-run reproduced every result "
+              "exactly on our machine, but GPU determinism is not guaranteed on other hardware. Finally, only two mitigation strategies (plus one diagnostic) were tested."))
     add(("h2", "5.5 Possible improvements and future work"))
     add(("bullets", [
         "Reweight or balance by **speaker** as well as by group, or use Group DRO with strong regularisation "

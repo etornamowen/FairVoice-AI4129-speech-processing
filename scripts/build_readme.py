@@ -133,7 +133,7 @@ the pipeline stops at stage 1 with these instructions.
 python run_pipeline.py
 ```
 This validates the data, extracts features (cached after the first run, ~6 min on 10 CPU cores), trains 32 CNNs
-(4 methods × [3 hold-out seeds + 5 CV folds]; measured ≈ 75 s per model, ≈ 45 min in total on an Apple M4 GPU), evaluates
+(4 methods × [3 hold-out seeds + 5 CV folds]; a complete from-scratch run took 66 min on an Apple M4), evaluates
 fairness, runs SHAP, the mitigation comparison and error analysis, executes the notebook and builds the Word + PDF report.
 Options: `--reuse-models` (skip re-training when saved models exist), `--skip-docs`, `--force-features`.
 Set `FAIRVOICE_DEVICE=cpu` for bit-for-bit repeatable (slower) training. Run the tests with `python -m pytest -q`.
@@ -168,8 +168,10 @@ print(predict_file("data/raw/crema_d/AudioWAV/1001_DFA_ANG_XX.wav", "models/base
 ## 14. Reproduce the experiments
 Every random choice is seeded (split seed 2026; training seeds {", ".join(map(str, S['seeds']))}; SHAP seed 0; bootstrap
 seed 0). The speaker split and fold of every actor are saved in `data/processed/speaker_splits.csv`. Re-running
-`python run_pipeline.py` regenerates all models, tables, figures, the notebook and the report. GPU (MPS) kernels are not
-guaranteed to be bit-identical between runs, so the last decimals may differ; with `FAIRVOICE_DEVICE=cpu` runs repeat exactly.
+`python run_pipeline.py` regenerates all models, tables, figures, the notebook and the report. We verified this: a
+from-scratch run in a clean copy (no cached features, models or results) reproduced every prediction and every number in
+`before_after_comparison.csv` exactly. GPU determinism is not guaranteed on other hardware or library versions; use
+`FAIRVOICE_DEVICE=cpu` if exact repetition matters more than speed.
 
 ## 15. Limitations
 * One acted, studio-recorded, English corpus; 91 actors, only 7 Asian (2 female) and no African or Ghanaian speakers.
