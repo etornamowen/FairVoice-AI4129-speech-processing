@@ -47,7 +47,8 @@ def files_under(rel: str):
         yield p
     elif p.is_dir():
         for f in sorted(p.rglob("*")):
-            if f.is_file() and not (EXCLUDE_PARTS & set(f.parts)) and f.suffix not in EXCLUDE_SUFFIX:
+            if (f.is_file() and not (EXCLUDE_PARTS & set(f.parts)) and f.suffix not in EXCLUDE_SUFFIX
+                    and not f.name.startswith("~$")):            # skip Microsoft Office lock files
                 yield f
 
 

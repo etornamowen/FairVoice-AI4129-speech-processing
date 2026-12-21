@@ -276,6 +276,21 @@ for f in ["xai_shap_family_importance.png", "xai_shap_top_channels_baseline.png"
     show(f, 860)
 display(pd.read_csv(TAB / "xai_occlusion_baseline.csv"))
 """)
+    md("""
+**Critical discussion – what the SHAP explanation does and does not show**
+
+*Shows:* which feature channels and time frames the score of the predicted emotion is most sensitive to, relative to
+typical training clips. The model relies mainly on MFCC / delta-MFCC dynamics, energy is the strongest single channel, and
+confident correct predictions use short, plausible regions (e.g. the loudest part of an angry sentence). Occlusion gives
+the same family ranking, which supports these family-level conclusions.
+
+*Does not show:* (i) causation or *why* a pattern means an emotion; (ii) a clean split between correlated features – MFCCs
+also encode energy (MFCC 0 ≈ log-energy) and some pitch, so a small pitch share does not prove pitch information is unused;
+(iii) exact values – expected gradients are a sampled approximation that depends on the reference clips, and only the
+predicted class of 300 test clips was explained; (iv) fairness – similar attribution for women and men does not mean equal
+accuracy; (v) robustness to sanity checks such as model randomisation, which we did not run. SHAP is evidence about what
+the model *uses*, not proof that its reasoning is right.
+""")
     # ------------------------------------------------------------------ 13 mitigation
     md("""
 ## 13. Bias mitigation evaluation

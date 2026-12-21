@@ -126,7 +126,7 @@ The notebook is already executed. It loads the saved models and results, re-comp
 they match the pipeline.
 
 ## 12. View the results
-* Report: `reports/FairVoice_Technical_Report.pdf` (and `.docx`) – 13 PDF pages
+* Report: `reports/FairVoice_Technical_Report.pdf` (and `.docx`) – 14 PDF pages
 * Figures: `results/figures/` (e.g. `confusion_matrix_baseline.png`, `cv_race_f1_before_after.png`,
   `xai_shap_family_importance.png`, `cv_mitigation_fairness.png`)
 * Tables: `results/tables/` (e.g. `cv_fairness_summary.csv`, `before_after_comparison.csv`, `cv_bootstrap_ci.csv`)

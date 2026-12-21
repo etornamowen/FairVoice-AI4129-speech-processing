@@ -17,3 +17,9 @@ data/features/*.npy
 reports/*.html
 submission/
 *.zip
+
+# Microsoft Office temporary lock files
+~$*
+
+# Exam question paper: kept locally, not published
+AI4129__Speech_Processing_QP__*.pdf

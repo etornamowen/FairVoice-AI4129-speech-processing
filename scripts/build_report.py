@@ -492,7 +492,23 @@ def build_blocks() -> list:
               f"{pc(qual['Q1 (noisiest)']['accuracy'])}, second {pc(qual['Q2']['accuracy'])}, third {pc(qual['Q3']['accuracy'])}), and "
               f"clips without detected pitch are recognised as well as others ({pc(qual['pYIN found no voiced frame']['accuracy'])} vs "
               f"{pc(qual['pitch available']['accuracy'])})."))
-    add(("h2", "4.4 Performance of the mitigation strategy and accuracy–fairness trade-offs"))
+    add(("h2", "4.4 What the explanation does and does not show"))
+    add(("p", f"**What SHAP shows.** It shows which inputs (feature channel × time frame) the model's score for the predicted "
+              f"emotion is most sensitive to, relative to typical training clips. It tells us that the CNN listens mainly to the "
+              f"spectral envelope and its changes, that energy is the most influential single channel, and that for confident "
+              f"correct predictions the evidence sits in short, plausible regions such as the loudest part of an angry sentence. "
+              f"The occlusion test gives the same ranking of feature families, which makes the family-level conclusions more trustworthy."))
+    add(("p", f"**What SHAP does not show.** (i) It shows *sensitivity*, not *cause*: it cannot say why a pattern means an "
+              f"emotion, or whether a human would use the same cue. (ii) The features are correlated – MFCCs also carry energy "
+              f"(the first coefficient is essentially log-energy) and some pitch information – so credit is split between correlated "
+              f"channels somewhat arbitrarily, and the small pitch share does not prove that pitch information is unused. "
+              f"(iii) Attributions depend on the reference clips and on sampling: expected gradients only approximately add up "
+              f"to the model output, and we explained {S['xai']['n_explain']} test clips for the predicted class only. (iv) Similar "
+              f"attribution shares for women and men do **not** mean the model is equally accurate or fair for them; fairness "
+              f"must be measured with the metrics in Section 3.5. (v) We did not run model-randomisation sanity checks "
+              f"{cite('adebayo2018')}, and the Asian group has too few explained clips for a reliable group-level explanation. "
+              f"SHAP is therefore useful evidence about *what the model uses*, not proof that its reasoning is correct."))
+    add(("h2", "4.5 Performance of the mitigation strategy and accuracy–fairness trade-offs"))
     add(("p", f"The primary mitigation did not make the model measurably fairer, and it reduced accuracy for every group. "
               f"The weights explain why. Reweighting is designed to give each sex × race group an equal share of the loss "
               f"(about 16% each, Table {nt()}). But the Asian-female share is carried by a **single training actor** whose clips get "
@@ -518,7 +534,7 @@ def build_blocks() -> list:
               f"Group-balanced reweighting on the hold-out training set. Effective sample size: "
               f"{ess['reweighted (power 1)']['effective_sample_size']:,.0f} of {ess['reweighted (power 1)']['n_clips']:,} clips "
               f"(tempered weights: {ess['tempered (power 0.5)']['effective_sample_size']:,.0f})."))
-    add(("h2", "4.5 Error analysis"))
+    add(("h2", "4.6 Error analysis"))
     p0, p1_, p2 = pairs[0], pairs[1], pairs[2]
     add(("p", f"The most frequent confusions (Figure {nf()}) are {p0['true'].lower()}→{p0['pred'].lower()} "
               f"({p0['%_of_true_class']:.0f}% of {p0['true'].lower()} clips), {p1_['true'].lower()}→{p1_['pred'].lower()} "
