@@ -493,11 +493,11 @@ def build_blocks() -> list:
               f"clips without detected pitch are recognised as well as others ({pc(qual['pYIN found no voiced frame']['accuracy'])} vs "
               f"{pc(qual['pitch available']['accuracy'])})."))
     add(("h2", "4.4 What the explanation does and does not show"))
-    add(("p", f"**What SHAP shows.** It shows which inputs (feature channel × time frame) the model's score for the predicted "
-              f"emotion is most sensitive to, relative to typical training clips. It tells us that the CNN listens mainly to the "
-              f"spectral envelope and its changes, that energy is the most influential single channel, and that for confident "
-              f"correct predictions the evidence sits in short, plausible regions such as the loudest part of an angry sentence. "
-              f"The occlusion test gives the same ranking of feature families, which makes the family-level conclusions more trustworthy."))
+    add(("p", "**What SHAP shows.** It shows which inputs (feature channel × time frame) the model's score for the predicted "
+              "emotion is most sensitive to, relative to typical training clips. It tells us that the CNN listens mainly to the "
+              "spectral envelope and its changes, that energy is the most influential single channel, and that for confident "
+              "correct predictions the evidence sits in short, plausible regions such as the loudest part of an angry sentence. "
+              "The occlusion test gives the same ranking of feature families, which makes the family-level conclusions more trustworthy."))
     add(("p", f"**What SHAP does not show.** (i) It shows *sensitivity*, not *cause*: it cannot say why a pattern means an "
               f"emotion, or whether a human would use the same cue. (ii) The features are correlated – MFCCs also carry energy "
               f"(the first coefficient is essentially log-energy) and some pitch information – so credit is split between correlated "
